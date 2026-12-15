@@ -20,7 +20,7 @@ The API is designed with a focus on clean backend architecture, maintainability,
 
 Explore and test the API through Swagger UI:
 
-**https://marketplace-api.ighfarhost.com/api/documentation**
+**https://marketplace-api.sibisadigital.com/api/documentation**
 
 ### Repository
 
